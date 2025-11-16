@@ -1,0 +1,9 @@
+/* Custom styles */
+.modal { display:none; position:fixed; inset:0; align-items:center; justify-content:center; background: rgba(0,0,0,0.4); z-index:50; padding:1rem;}
+.modal.is-open { display:flex; }
+.modal .panel { max-width:28rem; width:100%; }
+@keyframes dash {
+  to { stroke-dashoffset: 0; }
+}
+.modal-open { overflow: hidden; }
+.route-arrow { transition: transform 0.2s linear; transform-origin: center; }
